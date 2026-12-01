@@ -124,7 +124,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
 Want to suggest a server, report a bug, or request an update? Join the official RevivalNet Discord!
 
 <div align="center">
-  <a href="[INSERT_YOUR_DISCORD_INVITE_LINK_HERE]">
+  <a href="https://discord.gg/mySGrCm5Vb">
     <img src="https://img.shields.io/badge/Join_Our_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server">
   </a>
 </div>
