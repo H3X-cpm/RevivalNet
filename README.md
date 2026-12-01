@@ -94,7 +94,7 @@ I am building this tool for the community, by the community. This app is simply 
 
 ### 🚫 𝗟𝗶𝗰𝗲𝗻𝘀𝗲 & 𝗖𝗼𝗱𝗲 𝗨𝘀𝗮𝗴𝗲 (ライセンス)
 
-**Copyright (c) 2026 [Your Name]. All Rights Reserved.**
+**Copyright (c) 2026 ZyraX. All Rights Reserved.**
 
 This source code and all associated files are proprietary and confidential. 
 
