@@ -1,0 +1,7 @@
+build/
+*.o
+*.elf
+*.self
+*.pkg
+.DS_Store
+.vscode/
